@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="讨论大模型判断介入付费奖励、内容解锁与进度判定时的合同履行、条款控制、举证与合规设计。" />
+    <title>当大模型进入游戏：AI判断介入承诺结果的合规边界 | 李子礽法律研究</title>
+    <link rel="preload" href="../assets/fonts/chuangkit-jingang-subset.woff2?v=20261116" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../assets/fonts/source-han-sans-cn-regular-subset.woff2?v=20261116" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../assets/fonts/source-han-sans-cn-bold-subset.woff2?v=20261116" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../assets/fonts/avenir-black-subset.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../styles.css?v=articles-20261116" />
+    <link rel="stylesheet" href="report.css?v=articles-20261116" />
+  </head>
+  <body class="report-page article-page">
+    <div class="site-noise" aria-hidden="true"></div>
+    <header class="report-topbar">
+      <a class="brand" href="../index.html#reports" aria-label="返回研究文章列表">
+        <span class="brand-mark">§</span>
+        <span><strong>李子礽</strong><small>Research Article</small></span>
+      </a>
+      <a class="back-link" href="../index.html#reports">返回文章列表</a>
+    </header>
+    <main>
+      <section class="report-hero">
+        <p class="eyebrow">Game AI / Contract Performance / Compliance</p>
+        <h1><span>当大模型进入游戏：</span><span>AI判断介入承诺结果的合规边界</span></h1>
+        <p>讨论大模型判断介入付费奖励、内容解锁与进度判定时的合同履行、条款控制、举证与合规设计。</p>
+        <div class="report-tags" aria-label="文章关键词">
+          <span>游戏内大模型</span>
+          <span>合同履行</span>
+          <span>消费者保护</span>
+          <span>比较法研究</span>
+        </div>
+      </section>
+      <div class="report-shell">
+        <aside class="report-toc" aria-label="文章目录">
+          <strong>目录</strong>
+          <a class="toc-level-2" href="#section-1">一、AI判断进入合同给付的规范识别</a>
+          <a class="toc-level-2" href="#section-2">二、给付内容的确定：AI判断何时成为给付内容</a>
+          <a class="toc-level-3" href="#section-3">（一）给付内容特定化与合同化节点</a>
+          <a class="toc-level-3" href="#section-4">（二）评价政策与算法细节：透明度义务的法理边界</a>
+          <a class="toc-level-2" href="#section-5">三、开放评价的条款控制：条款效力审查与大模型更新规制</a>
+          <a class="toc-level-3" href="#section-6">（一）诚信原则的程序化转向</a>
+          <a class="toc-level-3" href="#section-7">（二）当然无效的格式条款</a>
+          <a class="toc-level-3" href="#section-8">（三）模型更新何时构成成就条件的实质性修改与保底救济机制</a>
+          <a class="toc-level-2" href="#section-9">四、争议发生后的违约判断与举证</a>
+          <a class="toc-level-2" href="#section-10">五、规则构建：以结算节点的划界为中心</a>
+          <a class="toc-level-3" href="#section-11">（一）第一层防线：结算节点与大模型的物理与逻辑隔离</a>
+          <a class="toc-level-3" href="#section-12">（二）第二层防线：开放评价场景下的程序控制与救济闭环</a>
+          <a class="toc-level-3" href="#section-13">（三）灰区节点的要素筛查与运行日志资产化</a>
+          <a class="toc-level-2" href="#section-14">主要参考资料</a>
+        </aside>
+        <article class="report-article">
+<p>2026年4月，Epic Games针对《堡垒之夜》（Fortnite）创作者开放了非玩家角色（NPC）接入大模型的交互功能。大模型的接入打破了NPC与玩家交互的传统模式，使得游戏交互不再完全依据固定台词与闭环结局，转为能够结合玩家输入、角色设定与当前游戏状态做出即时判断，并据此决定游戏内事件的发展——例如，玩家通过语言说服守卫后，城门随之开启。随着创作者岛屿接入AI角色并开放道具售卖，大模型应用与玩家付费产生了交集。值得注意的是，Epic已为此划定了明确的合规红线：其自营付费内容的取得仍由事先确定的硬编码规则判定，Epic未将任何结算节点交由大模型评价。这一商业决策亦可作为反向印证，也即经营者一旦将生成式AI的概率性判断引入付费给付结算，即可能触发难以控制的合同履行风险与合规问题。</p>
+<p>接入点的选择决定了AI判断的法律性质。若将AI用于纯粹的剧情演绎与对话交互，其仍属于游戏玩法的体验层机制设计；但若将其引入奖励发放、内容解锁或进度判定，AI判断的法律属性便由单纯的产品功能升格为合同义务的履行方式。在传统游戏玩法中，规则判定依据为公开、确定且可重复验证的代码指令（如首领血量归零），经营者提供的是明确的挑战机制；然而，当通关条件转化为“说服AI守卫”时，判定依据即转变为不透明且不可精准复述的概率性评价。这种从确定性规则向开放性生成评价的转变，使得条件成就脱离了双方共见的明确文本，进而触动了《中华人民共和国民法典》（下称《民法典》）诚实信用原则的规范底线。</p>
+<p>基于上述现实图景与法理冲突，当大模型的生成性判断介入玩家付费内容及给付承诺时，其法律边界应当如何厘清？本文遵循“规范识别—效力控制—举证重塑—制度构建”的体系分析框架，依次回答三个核心问题：其一，哪些接入节点会将AI判断转化为合同合规问题；其二，转化为合同问题后受何种法律规则的强制性约束；其三，游戏企业与平台应当如何构建兼顾技术创新与风险防控的双层合规体系。</p>
+<h2 id="section-1">一、AI判断进入合同给付的规范识别</h2>
+<p>当AI评价介入游戏玩法后，规范分析的核心在于界定哪些节点上的给付条件从“封闭的文本规则”演化为“运行中形成的开放评价”。这一区分划定了合同法审查介入的制度边界。</p>
+<p>在传统游戏设计中，玩家取得特定给付的条件<strong>构成事先确定且可能性封闭的集合</strong>——例如收集指定数量的道具、击败特定的关卡首领或限时抵达终点。条件成就与否，可直接参照事先公开的程序代码与规则文本逐项核验，玩家与经营者核对的是同一份确定性契约文本。即使玩家因个人操作未能击败首领，判定依据仍是确定、公开且可重复验证的程序逻辑，经营者履行的是提供确定性规则的义务，并不引发违约争议。</p>
+<p>接入AI评价后，公开呈现的任务规则不再直接锁定于给付条件本身，而是仅设定评价的基本框架（如创作者设定角色的人格属性、行为原则与判断目标），具体通关与否最终取决于大模型的即时生成判断。条件的决定机制遂从双方共见的闭环代码，转移至依赖模型概率分布的动态交互过程。此种概率生成不同于传统游戏数值设定的确定性概率：大模型的输出伴随着难以解释的神经元权重计算，经营者无法就单次判断提供必然的逻辑理由。</p>
+<p>以相对人的主观评价作为合同条件成就标准的规范范式，在普通法系中已有成熟的判例积淀，即“满意条款”（satisfaction clause）。在<em>Mattei v. Hopper</em>案中，法院认可了以当事人主观满意为条件的契约效力，但要求评价者行使裁量权时须恪守善意（good faith）；<sup><a class="article-citation" id="citation-1-1" href="#reference-1" aria-label="参考资料 1">1</a></sup>在<em>Steiner v. Thexton</em>案中，针对涉及商业质量等客观事项，法院则以客观合理人标准替代当事人的主观满意。<sup><a class="article-citation" id="citation-2-1" href="#reference-2" aria-label="参考资料 2">2</a></sup>两种审查路径的共同法理前提在于评价者系具备理性思考能力的自然人，能够阐明满意与否的具体理由，司法机关审查的正是该实体理由的真实性与合理性。</p>
+<p>然而，大模型的生成机制难以满足上述审查前提。由于大模型输出存在随机性与不可解释性，给付条件脱离了初始契约文本的确定性约束，实体层面上的理由审查归于失灵。当事后对实体评价理由的审查无法施行，法律控制重心必须前移至程序维度。即通过审查评价政策在缔约时是否充分披露、评价过程是否留痕可核验，以及同类输入的结果分布是否具备统计学意义上的合理一致性，将抽象的诚信原则转化为可被客观核验的程序事实。</p>
+<p>我国现行法为此提供了明确的规范适用接口：《民法典》第七条的诚信原则构成了对评价标准行使的宏观控制；第一百五十九条关于条件成就拟制的规定，可用于制约经营者不正当操纵条件成就的行为；第四百九十六条至第四百九十八条则提供了格式条款效力与解释的审查工具。<sup><a class="article-citation" id="citation-3-1" href="#reference-3" aria-label="参考资料 3">3</a></sup>这一转向引发了三个递进的规范审查层次：其一，给付内容特定化与评价政策的披露边界（见本文第二部分）；其二，“AI判断最终有效”格式条款的效力规制与模型更新约束（见本文第三部分）；其三，争议发生后证明妨碍与条件成就拟制的举证重塑（见本文第四部分）。</p>
+<h2 id="section-2">二、给付内容的确定：AI判断何时成为给付内容</h2>
+<p>AI评价接入后，经营者承诺的给付内容是否发生变更，决定了AI判断是否作为合同义务的审查范畴。</p>
+<h3 id="section-3">（一）给付内容特定化与合同化节点</h3>
+<p>以游戏内常见的“战令”（Battle Pass）机制为例：玩家购买战令，取得的是“按约定条件解锁奖励”的框架性安排，而非特定数字物品本身，其法律性质属于附条件给付合同。根据《民法典》第四百六十六条<sup><a class="article-citation" id="citation-4-1" href="#reference-4" aria-label="参考资料 4">4</a></sup>、《最高人民法院关于适用〈中华人民共和国民法典〉合同编通则部分的解释》第一条<sup><a class="article-citation" id="citation-5-1" href="#reference-5" aria-label="参考资料 5">5</a></sup>，解锁条件的具体范畴，需由购买页面陈述、战令规则、任务说明等公开陈述共同确定。</p>
+<p>由此可划分出两种典型场景：情形一：明示开放评价。即规则明确公示任务成就要经过AI动态评价（例如明确标注“请用任意方式说服守卫”）。在此情形下，AI评价未通过与传统玩法中的任务失败异曲同工，均属于约定的正常履行结果，经营者不构成违约。情形二：未告知引入评价。任务规则写明的是确定性条件（如“击败守卫”），玩家完成该行为后，经营者却引入事先未告知的AI动态评价阻碍解锁。此举属于单方变更已承诺的给付条件：玩家履行了合同义务，经营者未按约履行给付，这无疑构成违约；同时，由于该条件属于影响购买决策的重要交易信息，该行为亦违反《消费者权益保护法》第二十条有关真实告知义务的规定。<sup><a class="article-citation" id="citation-6-1" href="#reference-6" aria-label="参考资料 6">6</a></sup>此类场景中经营者的违约责任十分明确，此处不再赘述。然而规范分析更为关键的课题在于情形一的合法性边界：开放评价本身虽具备合法性，但其合法边界应当如何确定？</p>
+<p>本文认为，问题的关键在于给付内容的确定方法。根据《民法典》第四百六十六条；欧盟2019/770号指令第7条关于主观符合性的规定，对于购买页面、活动规则、任务说明及相关宣传文案所呈现的规则信息，需通过体系解释方法确定经营者做出的实质承诺。<sup><a class="article-citation" id="citation-7-1" href="#reference-7" aria-label="参考资料 7">7</a></sup>其核心判断标准在于：经营者通过公开陈述<strong>使特定结果特定化时，该结果即进入给付内容</strong>。若宣传承诺“完成指定任务即可领取特定奖励”，该奖励即进入合同给付范围；若明确告知“本剧情结局开放，结果由你与角色的交谈决定”，则开放评价本身即构成产品服务特征与给付内容的组成部分。</p>
+<p>《消费者权益保护法实施条例》第十二条将这一标准上升为法定义务：经营者通过商业宣传、通知、声明等方式<strong>对商品或者服务作出承诺的，应当向消费者履行。</strong><sup><a class="article-citation" id="citation-8-1" href="#reference-8" aria-label="参考资料 8">8</a></sup>反向规制路径则可见《消费者权益保护法》第二十条与欧盟《不公平商业做法指令》（Directive 2005/29/EC）第七条关于“误导性遗漏”的规定：重要交易条件未如实披露的，在我国法与欧盟法上均可独立构成违法，且不以违约为前提。<sup><a class="article-citation" id="citation-9-1" href="#reference-9" aria-label="参考资料 9">9</a></sup></p>
+<h3 id="section-4">（二）评价政策与算法细节：透明度义务的法理边界</h3>
+<p>在确立经营者的披露义务时，还需厘清“评价政策”与“技术细节”的界限。经营者披露的对象应当是评价政策（即评价依据何种原则进行、对奖励取得产生何种影响），而非大模型的内部算法与工作机制。这一区分在欧盟司法实践中有明确的判例支撑：在Kásler案（C-26/13）<sup><a class="article-citation" id="citation-10-1" href="#reference-10" aria-label="参考资料 10">10</a></sup>中，欧洲法院确立了透明性标准，要求合同条款须以消费者可清晰理解的方式呈现，<strong>使其足以评估该条款可能带来的经济后果</strong>；而在Lovasné Tóth案（C-34/18）<sup><a class="article-citation" id="citation-11-1" href="#reference-11" aria-label="参考资料 11">11</a></sup>判决主文第3项中，法院明确确认经营者并无义务向消费者告知一般性的内部程序性规则。两项判例共同确立了透明度义务的合理边界：评价原则及其对条件成就的影响必须做到清晰易懂，使消费者能够评估潜在风险与收益；而大模型的内部参数、权重分布及提示词（Prompt），属于无须公开披露的内部技术细节。强制要求公开提示词不仅缺乏法律依据，且该类信息对普通消费者而言亦不具备实际可操作性。</p>
+<h2 id="section-5">三、开放评价的条款控制：条款效力审查与大模型更新规制</h2>
+<h3 id="section-6">（一）诚信原则的程序化转向</h3>
+<p>普通法系中的“满意条款”之所以能获得合同法认可，核心在于法院可以通过审查评价者的具体理由，监督其行使裁量权时是否恪守善意。这一机制的法理前提在于<strong>评价者必须是具备理性表达能力的自然人</strong>，能够自主阐明满意与否的因果理由，司法机关据此对该实体理由的真实性与合理性展开审查。</p>
+<p><strong>然而，大模型并非具备理性思维与理由说明能力的主体。</strong>由于其输出源于高维向量与概率抽样，缺乏可供追溯与法律解释的因果逻辑，经营者与大模型本身均无法为某一次具体的“不满意”给出合理的因果说明。这就导致传统的实体理由审查彻底失灵——法院既无法判定AI是否存在“恶意”，也无法对AI的单次实体判断进行对错裁决。</p>
+<p>当事后理由审查机制无法实施时，控制机制只能前移至事前与事中，转化为对评价程序的三重核查：评价政策在缔约时是否已向消费者充分披露？评价过程是否严格按照披露的原则运行与留痕？同类或相似输入在系统内获得的结果分布是否具备合理的一致性？</p>
+<p>上述三重程序核查在现行法中均能找到具体的制度支撑：<strong>第一，评价政策的前置公示</strong>，对应经营者在消保法与合同法下的法定信息披露义务，确保消费者在缔约时即知悉评价框架；<strong>第二，评价过程的完整留痕</strong>，旨在满足合同履行的可核验性要求，将“经营者是否恪守政策”由无法考据的主观状态转化为可供司法抽查的客观事实；<strong>第三，输出结果的一致性要求</strong>，则直接对接争议发生后的举证机制——当同类输入出现显著的分布异常且经营者无法提供日志解释时，在我国法上触发《民事诉讼证据规定》第95条的证明妨碍不利推定<sup><a class="article-citation" id="citation-12-1" href="#reference-12" aria-label="参考资料 12">12</a></sup>，在欧盟法上则适用2019/770号指令第12条的合同不符合推定。<sup><a class="article-citation" id="citation-13-1" href="#reference-13" aria-label="参考资料 13">13</a></sup></p>
+<p>经由这三重程序核查，诚信原则或得以脱离不可琢磨的主观裁量，转化为客观可核验的程序事实。以“程序审查”替代“理由审查”，正是大模型评价条件下诚信原则得以落地实施的具体形态。</p>
+<h3 id="section-7">（二）当然无效的格式条款</h3>
+<p>即便程序合规，条款层面仍存在无效情形。“AI对任务是否完成的判断具有最终效力，玩家不得提出异议；无论判断原因如何，经营者均不承担责任”。此类免责条款无疑同时违反我国法与欧盟法的强制性规定。</p>
+<p>《民法典》第四百九十六条要求经营者对免除或者减轻其责任等重大利害关系的格式条款履行提示说明义务；未尽提示说明，或者不合理地限制消费者主要权利、免除经营者责任的，依第四百九十七条无效。</p>
+<p>比较法视野而言，欧盟法中，第93/13/EEC号《不公平合同条款指令》附件（下称《指令》附件）第1(q)目明确了排除异议与救济的有效性控制，其明确明确禁止经营者限制或剥夺消费者的诉权与法定救济手段。<sup><a class="article-citation" id="citation-14-1" href="#reference-14" aria-label="参考资料 14">14</a></sup>若游戏格式条款规定“大模型对通关与否的认定具有终局效力，玩家不得提出异议”，即属于单方剥夺消费者举证与救济权利，在C-34/18案（判决主文第2项）中被欧洲法院确认径行落入第1(q)目的审查范畴而归于无效。此外，欧盟法对评价对象进行分流的同时亦划定了适用边界。《指令》附件第1(m)目明确禁止“赋予经营者单方认定其交付的商品或服务是否符合合同、或给予其独占解释条款权利”的格式条款。<sup><a class="article-citation" id="citation-15-1" href="#reference-15" aria-label="参考资料 15">15</a></sup>C-34/18案（判决第74段）对此作出了关键的司法限缩：第1(m)目禁止经营者单方认定“自身交付是否符合合同”（即评价经营者自身履约），但并不禁止经营者设定机制来评价“玩家是否达成通关条件”（即评价消费者履约）。这一判例限缩为游戏行业进一步划定了清晰的合规边界：当经营者引入AI评价“玩家是否满足通关条件”时，该评价机制本身虽不受第1(m)目禁止，但绝对不得通过条款断绝玩家事后复核的通道，否则即触犯第1(q)目；反之，若经营者试图利用AI生成结果证明“官方提供的服务已达标”的，则直接构成第1(m)目所禁止的单方认定行为。</p>
+<h3 id="section-8">（三）模型更新何时构成成就条件的实质性修改与保底救济机制</h3>
+<p>在战令等持续性供给合同中，合同履行往往跨越较长的时间周期。玩家于赛季初缔约时面对的“说服守卫”任务，在赛季中可能因模型参数微调或系统提示词迭代而发生实际难度质变，而合同表面文本却未经任何变更。任务表述虽保持形式一致，但做出裁决的评价引擎已遭替换，给付条件的同一性在技术层面已不再成立。</p>
+<p>法理上判定模型更新是否构成合同条件修改的界限，<strong>在于该更新是否实质改变了消费者成就给付条件的可能性与难度曲线</strong>。根据更新内容的不同可划分为如下两类情形：<strong>其一为维持性更新</strong>，即仅用于修复逻辑漏洞、强化安全过滤或维持系统稳定运行的细微调整，因未改变评价倾向与取得概率，属于经营者履约辅助手段的合理调整，不构成对合同条件的变更；<strong>其二为实质性更新</strong>，即改变评价偏好、重塑输出概率分布或提高判定门槛的变更，即便其客观上提升了模型的交互质量，亦因改变了消费者的对价预期，在法律上构成对合同给付条件的实质性修改。</p>
+<p>对于此类单方变更行为，比较法与国内法均构建了严密的效力控制规则。欧盟2019/770号指令第19条明确将数字内容与服务的单方修改限定于极窄范畴，要求该修改<strong>须具备合同事先约定与正当理由、不得产生额外费用</strong><strong>及</strong><strong>履行提前告知义务，并在负面影响持续存在时赋予消费者法定解除权。</strong><sup><a class="article-citation" id="citation-16-1" href="#reference-16" aria-label="参考资料 16">16</a></sup>我国法上的接引路径则体现为《民法典》第四百九十七条对单方变更权条款的效力规制以及第五百零九条的诚信履行要求。用户协议中的“经营者保留随更新调整任务规则之权利”等概括性授权条款，因不合理地赋予经营者单方变更合同主要给付条件的特权，属于无效格式条款。</p>
+<p>在合规层面上，经营者应当建立“分级评估与双重保底”的风险闭环机制。维持性更新可直接上线；凡涉及评价倾向与输出分布调整的实质性更新，<strong>均须履行上线前评估、事前告知及版本记录留痕义务。</strong>当消费者对实质性更新提出异议时，本文认为经营者可提供如下救济通道：提供非AI评价的硬编码静态替代任务（如“完成指定击杀数量”），<strong>允许玩家通过确定性规则通关并取得对价</strong>，以此在保留合同关系的前提下闭环单方变更引发的违约风险。</p>
+<h2 id="section-9">四、争议发生后的违约判断与举证</h2>
+<p>争议发生后，违约如何认定、证明责任如何分配？这直接决定了经营者在投诉与诉讼中处于何种地位。AI评价引发的违约责任定性与一般违约责任别无二致，但其真正的难点在于证明过程。</p>
+<p>针对AI评价纠纷，本文认为应当确立一贯穿争议处理的核心原则，即<strong>程序</strong><strong>的</strong><strong>可复核性</strong>。</p>
+<p>对于“是否说服守卫”这类没有客观标准答案的履约评价，司法机关难以对模型做出的实体判断进行对错审查。法院能够审查且应当审查的，是评价程序的合规性：评价是否按照公示的政策运行、输入与输出日志是否完整留存、经营者承诺的纠错渠道是否真实有效。</p>
+<p>这一立场在外部法域已有明确的制度对照：欧盟2019/770号指令第12条确立了数字内容与服务合同中经营者负担的举证责任倒置规则：在提供服务后一年内出现的不符合约定情形，依法直接推定于交付时即已存在，且须由经营者承担证明责任。在这一机制背景下，由于大模型内部运算逻辑不可直观复原，经营者若仅凭抽象的“AI判断无误”进行抗辩，根本无法在诉讼中击破不符合约定的法律推定。经营者若要证明其给付符合合同要求，唯一的举证途径即为出示完整的评价政策、系统提示词快照及运行日志。由此，评价过程的数据留痕不再是经营者自治层面的技术管理手段，而是其在法定举证责任倒置压力下抵御违约认定的抗辩要件。</p>
+<p>针对大模型评价引发的给付争议，我国法体系提供了一条独特的实体与程序联动救济路径——将《民事诉讼证据规定》第九十五条的证明妨碍规则，与《民法典》第一百五十九条的条件成就拟制制度深度融合，构建起重塑后的举证责任动态分配机制。</p>
+<p>首先，受限于信息不对称与技术黑盒的客观情况，<strong>消费者仅负担初步举证责任</strong>，只需证明其语言输入符合常理、且同类交互在系统内呈现出显著的输出异常（如相同语义表述在同群玩家中遭遇系统性拒绝），即可完成初步证明。其次，由于大模型运行日志、底层提示词与神经元权重完全由经营者单方控制，若经营者拒不提交全量运行日志，或无法就该概率输出异常提供合理的逻辑说明，法院即依据《最高人民法院关于民事诉讼证据的若干规定》第九十五条，启动证明妨碍的不利推定，认定经营者未尽到程序合规义务。最后，在证明妨碍成立的前提下，司法机关得以进一步认定经营者系为自身利益（如控制战令奖励发放率）不正当阻止给付条件成就，进而直接适用《民法典》第一百五十九条的法定效果，判定该条件视为已经成就。消费者无需重新接受模型评测，亦无需解除合同，即可直接主张取得合同约定的特定给付。</p>
+<p>将此机制置于比较法视野下考察，更显现出我国法独特的制度优势。欧盟2019/770号指令对类似争议主要依托“合同不符合”（Non-conformity）体系展开救济，其审查重心在于给付是否符合合同约定，救济效果多局限于判令经营者采取补救措施、减少价款或解除合同。而我国《民法典》第一百五十九条则提供了一个更为强有力的诉讼制度工具：它将争议焦点从单纯的“给付质量是否达标”，转向经营者“是否不正当干预条件成就”。消费者无需艰难地证明大模型的实体判断“究竟错在哪里”，只需证明经营者在程序层面阻止了条件成就，即可请求给付。这种中欧诉讼路径的差异意味着，同一种不透明评价机制在欧盟法下可能仅面临降价或解约风险，但在我国法下却极易触发“条件直接视为成就”的胜诉后果。面向多法域运营的产品，合规架构自始即应依据更严格的我国法标准展开设计。</p>
+<h2 id="section-10">五、规则构建：以结算节点的划界为中心</h2>
+<p>前述规范分析厘清了AI动态评价接入合同后的效力审查与举证规则。然而，将法律边界转化为游戏产业的技术与管理规制，仍需进一步构建清晰的合规体制机制。本文认为，实务构建的核心在于确立以“结算节点”为中心的双层防御体系：一为通过架构隔离将合同给付风险降至最低；二为在无法隔离的开放评价场景下，通过程序控制闭环合规漏洞。</p>
+<h3 id="section-11">（一）第一层防线：结算节点与大模型的物理与逻辑隔离</h3>
+<p>合规制度构建的首要原则系确立严格的架构隔离线。经营者应当在产品底层逻辑中明确划分“体验层”与“结算层”。<strong>大模型的动态生成评价</strong><strong>应当限于</strong><strong>运用于剧情分支、角色性格演绎及体验交互等体验层环节</strong>；凡涉及已付费内容解锁、明确承诺之对价交付以及单次不可逆的权益判定等结算节点，其最终裁决权必须交由事先确定、逻辑封闭的确定性硬编码规则行使。</p>
+<p>当给付条件回归确定性规则集合，AI评价即不再产生合同法上的给付法律后果，从而避开给付不确定之风险。这一架构安排在游戏产业中已有成熟实践。以本文最初所提及，Epic Games在《堡垒之夜》中虽对创作者开放了大模型NPC交互功能，<strong>但在其自营付费内容的给付判定上，依然严格恪守确定性代码结算逻辑，从而实现了技术创新与合同合规的物理分离</strong>。在规则形态上，该第一层防线对于平台型经营者而言，体现为创作者生态治理规则中的强制性接入标准；对于自研型企业而言，则体现为产品研发管线中的物理与逻辑隔离架构。</p>
+<h3 id="section-12">（二）第二层防线：开放评价场景下的程序控制与救济闭环</h3>
+<p>当经营者将“AI动态评价”本身作为产品卖点并与付费对价挂钩时，架构隔离被跨越，经营者需退而求其次，建立第二层程序控制防线。程序控制的核心在于<strong>将前述事前披露、事中评估与事后救济贯穿于产品运行全流程。</strong></p>
+<p>具体而言，经营者须建立三项互为支撑的程序机制：<strong>其一为事前透明机制，</strong>即在缔约前向消费者充分披露评价政策与基本原则，明确提示评价的概率特征及风险；<strong>其二为更新评估机制，</strong>对影响评价倾向或输出概率分布的模型迭代实施分级审查，建立事前告知与版本快照留痕制度，严禁通过隐藏提示词修改变相单方变更合同条件；<strong>其三为事后救济机制，</strong>内置真实有效的纠错路径。在事后救济的通道设计上，静态任务替代通关机制（即允许对AI评价存疑的玩家选择通过硬编码的传统确定性任务完成通关）具有独特的合规闭环价值，其能在维持合同关系与不退款的前提下，彻底化解单方变更给付条件引致的违约风险。</p>
+<h3 id="section-13">（三）灰区节点的要素筛查与运行日志资产化</h3>
+<p>在体验层与结算层之间，存在大量AI评价间接影响实体权益的“灰色地带”，例如AI评价决定任务时长，而时长累积最终决定战令进度。对此类灰区节点，经营者需运用三要素标准进行合规筛查：即评价是否与付费对价挂钩、任务完成判定是否为单次不可重复、以及输出结果在技术上是否可验证。凡同时具备上述三要素的节点，应当禁止由大模型做出终局决策，强制回归第一层隔离规则；对于仅具备部分要素的灰区节点，则必须严格适用第二层程序控制规则。</p>
+<p>在此基础上，评价过程的运行日志留痕不仅是经营者履行合规义务的成本，更是其在争议解决中抵御诉讼风险的核心数据。无论是在欧盟2019/770号指令第12条规定的法定举证责任倒置体系下，还是在我国《民事诉讼证据规定》第九十五条的证明妨碍审查中，完整留存的系统提示词快照、接口调用记录与概率输出日志，均系经营者证明自身恪守程序合规、击破“不正当阻止条件成就”推定的唯一证据支撑。将运行日志资产化并纳入合规审查体系，方能在技术演变与法律规制的动态博弈中，实现大模型应用与合同合规的深度融合。</p>
+<h2 id="section-14">主要参考资料</h2>
+<p class="article-reference" id="reference-1">[1] <a href="https://law.justia.com/cases/california/supreme-court/2d/51/119.html" target="_blank" rel="noopener noreferrer">Mattei v. Hopper, 51 Cal. 2d 119 (1958).</a> <a class="reference-back" href="#citation-1-1" aria-label="返回参考资料 1 的正文引注">返回正文</a></p>
+<p class="article-reference" id="reference-2">[2] <a href="https://openjurist.org/48/cal4th/411/steiner-v-thexton-2586573" target="_blank" rel="noopener noreferrer">Steiner v. Thexton, 48 Cal. 4th 411 (2010).</a> <a class="reference-back" href="#citation-2-1" aria-label="返回参考资料 2 的正文引注">返回正文</a></p>
+<p class="article-reference" id="reference-3">[3] 《中华人民共和国民法典》第七条、第一百五十九条、第四百九十六条至第四百九十八条。 <a class="reference-back" href="#citation-3-1" aria-label="返回参考资料 3 的正文引注">返回正文</a></p>
+<p class="article-reference" id="reference-4">[4] 《中华人民共和国民法典》第四百六十六条。 <a class="reference-back" href="#citation-4-1" aria-label="返回参考资料 4 的正文引注">返回正文</a></p>
+<p class="article-reference" id="reference-5">[5] 《最高人民法院关于适用〈中华人民共和国民法典〉合同编通则部分的解释》（法释〔2023〕13号）第一条。 <a class="reference-back" href="#citation-5-1" aria-label="返回参考资料 5 的正文引注">返回正文</a></p>
+<p class="article-reference" id="reference-6">[6] 《中华人民共和国消费者权益保护法》第二十条。 <a class="reference-back" href="#citation-6-1" aria-label="返回参考资料 6 的正文引注">返回正文</a></p>
+<p class="article-reference" id="reference-7">[7] <a href="https://eur-lex.europa.eu/eli/dir/2019/770/oj" target="_blank" rel="noopener noreferrer">Directive (EU) 2019/770 of 20 May 2019, Article 7.</a> <a class="reference-back" href="#citation-7-1" aria-label="返回参考资料 7 的正文引注">返回正文</a></p>
+<p class="article-reference" id="reference-8">[8] 《中华人民共和国消费者权益保护法实施条例》第十二条。 <a class="reference-back" href="#citation-8-1" aria-label="返回参考资料 8 的正文引注">返回正文</a></p>
+<p class="article-reference" id="reference-9">[9] <a href="https://eur-lex.europa.eu/eli/dir/2005/29/oj" target="_blank" rel="noopener noreferrer">Directive 2005/29/EC concerning unfair business-to-consumer commercial practices, Article 7.</a> <a class="reference-back" href="#citation-9-1" aria-label="返回参考资料 9 的正文引注">返回正文</a></p>
+<p class="article-reference" id="reference-10">[10] <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62013CJ0026" target="_blank" rel="noopener noreferrer">CJEU, Case C-26/13, Kásler.</a> <a class="reference-back" href="#citation-10-1" aria-label="返回参考资料 10 的正文引注">返回正文</a></p>
+<p class="article-reference" id="reference-11">[11] <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62018CJ0034" target="_blank" rel="noopener noreferrer">CJEU, Case C-34/18, Lovasné Tóth.</a> <a class="reference-back" href="#citation-11-1" aria-label="返回参考资料 11 的正文引注">返回正文</a></p>
+<p class="article-reference" id="reference-12">[12] 《最高人民法院关于民事诉讼证据的若干规定》（法释〔2019〕19号）第九十五条。 <a class="reference-back" href="#citation-12-1" aria-label="返回参考资料 12 的正文引注">返回正文</a></p>
+<p class="article-reference" id="reference-13">[13] <a href="https://eur-lex.europa.eu/eli/dir/2019/770/oj" target="_blank" rel="noopener noreferrer">Directive (EU) 2019/770, Article 12.</a> <a class="reference-back" href="#citation-13-1" aria-label="返回参考资料 13 的正文引注">返回正文</a></p>
+<p class="article-reference" id="reference-14">[14] <a href="https://eur-lex.europa.eu/eli/dir/1993/13/oj" target="_blank" rel="noopener noreferrer">Council Directive 93/13/EEC, Annex, point 1(q).</a> <a class="reference-back" href="#citation-14-1" aria-label="返回参考资料 14 的正文引注">返回正文</a></p>
+<p class="article-reference" id="reference-15">[15] <a href="https://eur-lex.europa.eu/eli/dir/1993/13/oj" target="_blank" rel="noopener noreferrer">Council Directive 93/13/EEC, Annex, point 1(m).</a> <a class="reference-back" href="#citation-15-1" aria-label="返回参考资料 15 的正文引注">返回正文</a></p>
+<p class="article-reference" id="reference-16">[16] <a href="https://eur-lex.europa.eu/eli/dir/2019/770/oj" target="_blank" rel="noopener noreferrer">Directive (EU) 2019/770, Article 19.</a> <a class="reference-back" href="#citation-16-1" aria-label="返回参考资料 16 的正文引注">返回正文</a></p>
+        </article>
+      </div>
+    </main>
+    <script src="report.js"></script>
+  </body>
+</html>

@@ -198,6 +198,46 @@
   font-weight: 900;
 }
 
+.article-page .report-article a {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+  overflow-wrap: anywhere;
+}
+
+.article-page .report-article sup {
+  line-height: 0;
+}
+
+.article-page .article-citation {
+  scroll-margin-top: 7rem;
+  color: #285747;
+}
+
+.article-page .report-article .article-reference {
+  scroll-margin-top: 7rem;
+  text-indent: 0;
+  overflow-wrap: anywhere;
+}
+
+.article-page .reference-back {
+  margin-left: 0.5rem;
+  color: #285747;
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.article-figure figcaption {
+  padding: 0.75rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+  text-align: center;
+}
+
+.article-page :target {
+  outline: 2px solid #285747;
+  outline-offset: 0.2rem;
+}
+
 .callout-title strong {
   color: inherit;
   font-family: inherit;

@@ -1,7 +1,7 @@
 @font-face {
   font-family: "Chuangkit Jingang";
   src:
-    url("./assets/fonts/chuangkit-jingang-subset.woff2") format("woff2"),
+    url("./assets/fonts/chuangkit-jingang-subset.woff2?v=20261116") format("woff2"),
     url("./assets/fonts/chuangkit-jingang.otf") format("opentype");
   font-display: swap;
   font-style: normal;
@@ -11,7 +11,7 @@
 @font-face {
   font-family: "Source Han Sans CN Local";
   src:
-    url("./assets/fonts/source-han-sans-cn-regular-subset.woff2") format("woff2"),
+    url("./assets/fonts/source-han-sans-cn-regular-subset.woff2?v=20261116") format("woff2"),
     url("./assets/fonts/source-han-sans-cn-regular.otf") format("opentype");
   font-display: swap;
   font-style: normal;
@@ -21,7 +21,7 @@
 @font-face {
   font-family: "Source Han Sans CN Bold Local";
   src:
-    url("./assets/fonts/source-han-sans-cn-bold-subset.woff2") format("woff2"),
+    url("./assets/fonts/source-han-sans-cn-bold-subset.woff2?v=20261116") format("woff2"),
     url("./assets/fonts/source-han-sans-cn-bold.otf") format("opentype");
   font-display: swap;
   font-style: normal;
@@ -1099,6 +1099,12 @@ h1 {
   align-items: stretch;
 }
 
+.featured-report-list {
+  display: grid;
+  min-width: 0;
+  gap: 1rem;
+}
+
 .reports {
   width: 100%;
   max-width: none;
@@ -1125,6 +1131,7 @@ h1 {
   min-height: 25rem;
   overflow: hidden;
   padding: clamp(1.1rem, 3vw, 2rem);
+  padding-bottom: 10rem;
   border: 2px solid var(--ink);
   border-radius: 8px;
   background: var(--paper);
@@ -1144,6 +1151,11 @@ h1 {
   transform: none;
 }
 
+.featured-report.featured-report-deep-blue::after {
+  filter: url("#squid-deep-blue");
+  opacity: 0.96;
+}
+
 .featured-report .eyebrow,
 .featured-report p {
   color: var(--muted);
@@ -1154,6 +1166,7 @@ h1 {
   margin-top: 1rem;
   font-family: var(--display);
   font-size: 3.05rem;
+  text-wrap: balance;
 }
 
 .report-meter {
@@ -1921,7 +1934,8 @@ h1 {
   }
 
   .report-layout,
-  .report-list {
+  .report-list,
+  .featured-report-list {
     gap: 0.8rem;
   }
 
