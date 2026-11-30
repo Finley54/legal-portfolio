@@ -1,7 +1,7 @@
 @font-face {
   font-family: "Chuangkit Jingang";
   src:
-    url("./assets/fonts/chuangkit-jingang-subset.woff2?v=20261116") format("woff2"),
+    url("./assets/fonts/chuangkit-jingang-subset.woff2?v=reports-20261201") format("woff2"),
     url("./assets/fonts/chuangkit-jingang.otf") format("opentype");
   font-display: swap;
   font-style: normal;
@@ -11,7 +11,7 @@
 @font-face {
   font-family: "Source Han Sans CN Local";
   src:
-    url("./assets/fonts/source-han-sans-cn-regular-subset.woff2?v=20261116") format("woff2"),
+    url("./assets/fonts/source-han-sans-cn-regular-subset.woff2?v=reports-20261201") format("woff2"),
     url("./assets/fonts/source-han-sans-cn-regular.otf") format("opentype");
   font-display: swap;
   font-style: normal;
@@ -21,7 +21,7 @@
 @font-face {
   font-family: "Source Han Sans CN Bold Local";
   src:
-    url("./assets/fonts/source-han-sans-cn-bold-subset.woff2?v=20261116") format("woff2"),
+    url("./assets/fonts/source-han-sans-cn-bold-subset.woff2?v=reports-20261201") format("woff2"),
     url("./assets/fonts/source-han-sans-cn-bold.otf") format("opentype");
   font-display: swap;
   font-style: normal;
@@ -454,23 +454,17 @@ h1 {
 .quick-stats {
   display: grid;
   max-width: 48rem;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.7rem;
   margin-top: 2rem;
 }
 
 .quick-stats div {
-  grid-column: span 2;
   min-height: 5.2rem;
   padding: 0.85rem;
   border: 2px solid var(--ink);
   border-radius: 6px;
   background: rgba(255, 250, 240, 0.82);
-}
-
-.quick-stats div:nth-child(4),
-.quick-stats div:nth-child(5) {
-  grid-column: span 3;
 }
 
 .quick-stats strong,
@@ -1563,17 +1557,10 @@ h1 {
     font-size: 1rem;
   }
 
-  .quick-stats,
   .bridge-grid,
   .project-grid,
   .profile-grid {
     grid-template-columns: 1fr;
-  }
-
-  .quick-stats div,
-  .quick-stats div:nth-child(4),
-  .quick-stats div:nth-child(5) {
-    grid-column: auto;
   }
 
   .hero-visual {
@@ -1681,20 +1668,13 @@ h1 {
   }
 
   .quick-stats {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0.55rem;
     margin-top: 1.25rem;
   }
 
   .quick-stats div {
-    grid-column: auto;
     min-height: auto;
     padding: 0.7rem;
-  }
-
-  .quick-stats div:nth-child(4),
-  .quick-stats div:nth-child(5) {
-    grid-column: 1 / -1;
   }
 
   .quick-stats strong {
@@ -2047,11 +2027,6 @@ h1 {
 
   .quick-stats {
     grid-template-columns: 1fr;
-  }
-
-  .quick-stats div:nth-child(4),
-  .quick-stats div:nth-child(5) {
-    grid-column: auto;
   }
 
   .hero-visual {

@@ -5,12 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="讨论大模型判断介入付费奖励、内容解锁与进度判定时的合同履行、条款控制、举证与合规设计。" />
     <title>当大模型进入游戏：AI判断介入承诺结果的合规边界 | 李子礽法律研究</title>
-    <link rel="preload" href="../assets/fonts/chuangkit-jingang-subset.woff2?v=20261116" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="../assets/fonts/source-han-sans-cn-regular-subset.woff2?v=20261116" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="../assets/fonts/source-han-sans-cn-bold-subset.woff2?v=20261116" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../assets/fonts/chuangkit-jingang-subset.woff2?v=reports-20261201" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../assets/fonts/source-han-sans-cn-regular-subset.woff2?v=reports-20261201" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../assets/fonts/source-han-sans-cn-bold-subset.woff2?v=reports-20261201" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="../assets/fonts/avenir-black-subset.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="../styles.css?v=articles-20261116" />
-    <link rel="stylesheet" href="report.css?v=articles-20261116" />
+    <link rel="stylesheet" href="../styles.css?v=reports-20261201" />
+    <link rel="stylesheet" href="report.css?v=ai-figures-20261116" />
   </head>
   <body class="report-page article-page">
     <div class="site-noise" aria-hidden="true"></div>
@@ -55,6 +55,16 @@
 <p>2026年4月，Epic Games针对《堡垒之夜》（Fortnite）创作者开放了非玩家角色（NPC）接入大模型的交互功能。大模型的接入打破了NPC与玩家交互的传统模式，使得游戏交互不再完全依据固定台词与闭环结局，转为能够结合玩家输入、角色设定与当前游戏状态做出即时判断，并据此决定游戏内事件的发展——例如，玩家通过语言说服守卫后，城门随之开启。随着创作者岛屿接入AI角色并开放道具售卖，大模型应用与玩家付费产生了交集。值得注意的是，Epic已为此划定了明确的合规红线：其自营付费内容的取得仍由事先确定的硬编码规则判定，Epic未将任何结算节点交由大模型评价。这一商业决策亦可作为反向印证，也即经营者一旦将生成式AI的概率性判断引入付费给付结算，即可能触发难以控制的合同履行风险与合规问题。</p>
 <p>接入点的选择决定了AI判断的法律性质。若将AI用于纯粹的剧情演绎与对话交互，其仍属于游戏玩法的体验层机制设计；但若将其引入奖励发放、内容解锁或进度判定，AI判断的法律属性便由单纯的产品功能升格为合同义务的履行方式。在传统游戏玩法中，规则判定依据为公开、确定且可重复验证的代码指令（如首领血量归零），经营者提供的是明确的挑战机制；然而，当通关条件转化为“说服AI守卫”时，判定依据即转变为不透明且不可精准复述的概率性评价。这种从确定性规则向开放性生成评价的转变，使得条件成就脱离了双方共见的明确文本，进而触动了《中华人民共和国民法典》（下称《民法典》）诚实信用原则的规范底线。</p>
 <p>基于上述现实图景与法理冲突，当大模型的生成性判断介入玩家付费内容及给付承诺时，其法律边界应当如何厘清？本文遵循“规范识别—效力控制—举证重塑—制度构建”的体系分析框架，依次回答三个核心问题：其一，哪些接入节点会将AI判断转化为合同合规问题；其二，转化为合同问题后受何种法律规则的强制性约束；其三，游戏企业与平台应当如何构建兼顾技术创新与风险防控的双层合规体系。</p>
+<figure class="report-figure article-figure ai-article-figure" id="figure-1">
+  <div class="ai-scene-labels" aria-hidden="true">
+    <span>仅影响对话与剧情</span>
+    <span>影响已承诺奖励的取得</span>
+  </div>
+  <a href="../assets/articles/game-ai-contract-boundaries/ai-gatekeeper-scenarios.webp" target="_blank" rel="noopener" aria-label="查看原图：AI守卫影响游戏体验与奖励取得的场景对照">
+    <img src="../assets/articles/game-ai-contract-boundaries/ai-gatekeeper-scenarios.webp" alt="场景示意：左侧玩家与AI守卫的交流仅影响剧情分支；右侧AI判断还影响承诺奖励的取得。" width="1774" height="887" loading="lazy" />
+  </a>
+  <figcaption>图1 同一场景，两个不同的法律接入点（场景示意）</figcaption>
+</figure>
 <h2 id="section-1">一、AI判断进入合同给付的规范识别</h2>
 <p>当AI评价介入游戏玩法后，规范分析的核心在于界定哪些节点上的给付条件从“封闭的文本规则”演化为“运行中形成的开放评价”。这一区分划定了合同法审查介入的制度边界。</p>
 <p>在传统游戏设计中，玩家取得特定给付的条件<strong>构成事先确定且可能性封闭的集合</strong>——例如收集指定数量的道具、击败特定的关卡首领或限时抵达终点。条件成就与否，可直接参照事先公开的程序代码与规则文本逐项核验，玩家与经营者核对的是同一份确定性契约文本。即使玩家因个人操作未能击败首领，判定依据仍是确定、公开且可重复验证的程序逻辑，经营者履行的是提供确定性规则的义务，并不引发违约争议。</p>
@@ -97,6 +107,12 @@
 <p>将此机制置于比较法视野下考察，更显现出我国法独特的制度优势。欧盟2019/770号指令对类似争议主要依托“合同不符合”（Non-conformity）体系展开救济，其审查重心在于给付是否符合合同约定，救济效果多局限于判令经营者采取补救措施、减少价款或解除合同。而我国《民法典》第一百五十九条则提供了一个更为强有力的诉讼制度工具：它将争议焦点从单纯的“给付质量是否达标”，转向经营者“是否不正当干预条件成就”。消费者无需艰难地证明大模型的实体判断“究竟错在哪里”，只需证明经营者在程序层面阻止了条件成就，即可请求给付。这种中欧诉讼路径的差异意味着，同一种不透明评价机制在欧盟法下可能仅面临降价或解约风险，但在我国法下却极易触发“条件直接视为成就”的胜诉后果。面向多法域运营的产品，合规架构自始即应依据更严格的我国法标准展开设计。</p>
 <h2 id="section-10">五、规则构建：以结算节点的划界为中心</h2>
 <p>前述规范分析厘清了AI动态评价接入合同后的效力审查与举证规则。然而，将法律边界转化为游戏产业的技术与管理规制，仍需进一步构建清晰的合规体制机制。本文认为，实务构建的核心在于确立以“结算节点”为中心的双层防御体系：一为通过架构隔离将合同给付风险降至最低；二为在无法隔离的开放评价场景下，通过程序控制闭环合规漏洞。</p>
+<figure class="report-figure article-figure ai-article-figure" id="figure-2">
+  <a href="../assets/articles/game-ai-contract-boundaries/experience-settlement-flow.webp" target="_blank" rel="noopener" aria-label="查看原图：体验层与结算层的合规分工">
+    <img src="../assets/articles/game-ai-contract-boundaries/experience-settlement-flow.webp" alt="建议的隔离方案：体验层由玩家输入经AI判断影响对话与剧情；结算层按约定给付条件经确定性规则核验发放奖励；争议发生后进行日志复核、人工纠错或提供静态替代任务。开放评价场景另需披露、留痕与复核。" width="1586" height="992" loading="lazy" />
+  </a>
+  <figcaption>图2 体验层与结算层的合规分工（建议方案）</figcaption>
+</figure>
 <h3 id="section-11">（一）第一层防线：结算节点与大模型的物理与逻辑隔离</h3>
 <p>合规制度构建的首要原则系确立严格的架构隔离线。经营者应当在产品底层逻辑中明确划分“体验层”与“结算层”。<strong>大模型的动态生成评价</strong><strong>应当限于</strong><strong>运用于剧情分支、角色性格演绎及体验交互等体验层环节</strong>；凡涉及已付费内容解锁、明确承诺之对价交付以及单次不可逆的权益判定等结算节点，其最终裁决权必须交由事先确定、逻辑封闭的确定性硬编码规则行使。</p>
 <p>当给付条件回归确定性规则集合，AI评价即不再产生合同法上的给付法律后果，从而避开给付不确定之风险。这一架构安排在游戏产业中已有成熟实践。以本文最初所提及，Epic Games在《堡垒之夜》中虽对创作者开放了大模型NPC交互功能，<strong>但在其自营付费内容的给付判定上，依然严格恪守确定性代码结算逻辑，从而实现了技术创新与合同合规的物理分离</strong>。在规则形态上，该第一层防线对于平台型经营者而言，体现为创作者生态治理规则中的强制性接入标准；对于自研型企业而言，则体现为产品研发管线中的物理与逻辑隔离架构。</p>
