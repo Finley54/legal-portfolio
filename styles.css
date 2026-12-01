@@ -1,7 +1,7 @@
 @font-face {
   font-family: "Chuangkit Jingang";
   src:
-    url("./assets/fonts/chuangkit-jingang-subset.woff2?v=reports-20261201") format("woff2"),
+    url("./assets/fonts/chuangkit-jingang-subset.woff2?v=profile-20261201") format("woff2"),
     url("./assets/fonts/chuangkit-jingang.otf") format("opentype");
   font-display: swap;
   font-style: normal;
@@ -11,7 +11,7 @@
 @font-face {
   font-family: "Source Han Sans CN Local";
   src:
-    url("./assets/fonts/source-han-sans-cn-regular-subset.woff2?v=reports-20261201") format("woff2"),
+    url("./assets/fonts/source-han-sans-cn-regular-subset.woff2?v=profile-20261201") format("woff2"),
     url("./assets/fonts/source-han-sans-cn-regular.otf") format("opentype");
   font-display: swap;
   font-style: normal;
@@ -21,7 +21,7 @@
 @font-face {
   font-family: "Source Han Sans CN Bold Local";
   src:
-    url("./assets/fonts/source-han-sans-cn-bold-subset.woff2?v=reports-20261201") format("woff2"),
+    url("./assets/fonts/source-han-sans-cn-bold-subset.woff2?v=profile-20261201") format("woff2"),
     url("./assets/fonts/source-han-sans-cn-bold.otf") format("opentype");
   font-display: swap;
   font-style: normal;
@@ -1485,8 +1485,8 @@ h1 {
   }
 
   .project-card,
-  .project-card:nth-child(1),
-  .project-card:nth-child(2) {
+  .project-card:nth-of-type(1),
+  .project-card:nth-of-type(2) {
     grid-column: auto;
   }
 
